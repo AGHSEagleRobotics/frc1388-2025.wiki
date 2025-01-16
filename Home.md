@@ -4,3 +4,4 @@
 
 #### Elevator
 - [Elevator Height Measurement](Elevator/Elevator Height Measurement.png "Elevator Height Measurement")
+* [Elevator Height Measurement](https://github.com/AGHSEagleRobotics/frc1388-2025/wiki/Elevator/Elevator Height Measurement.png)
